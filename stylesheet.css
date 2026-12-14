@@ -1,0 +1,4 @@
+/* Search grid sizes each result for a single-line label; reserve room for two lines. */
+.grid-search-results .overview-icon-with-label StLabel {
+  min-height: 2.6em;
+}

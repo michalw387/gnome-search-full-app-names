@@ -1,0 +1,9 @@
+{
+  "uuid": "search-full-app-names@michalw387.github.io",
+  "name": "Search Full App Names",
+  "description": "Shows application names in overview search results on two lines instead of truncating them.",
+  "shell-version": [
+    "50"
+  ],
+  "url": "https://github.com/michalw387/gnome-search-full-app-names"
+}
